@@ -2,7 +2,7 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from models import Task
+from app.models import Task
 
 
 def save_tasks(path: str | Path, tasks: list[Task]) -> None:

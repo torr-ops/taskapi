@@ -1,6 +1,6 @@
 import pytest
 
-from manager import TaskManager, TaskNotFoundError
+from app.manager import TaskManager, TaskNotFoundError
 
 
 def test_add_creates_task_with_title():
